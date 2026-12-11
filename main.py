@@ -4,5 +4,5 @@ operacja = input(’podaj operacje: ’)
 if operacja == ’+’:
 print(f’{a} + {b} = {a+b}’)
  elif operacja == ’*’:
-3
+
 print(f’{a} * {b} = {a*b}’)
